@@ -148,8 +148,7 @@ linguist processed files: 1839
      1ms-10ms 42.849375%
      10ms-100ms 3.099511%
 ```
-
-![histogram](/post/enry/distribution.png)
+![distribution](https://user-images.githubusercontent.com/1573114/77120289-c4c24400-6a38-11ea-83ff-9ce7c61f7506.png)
 
 As you can see, *enry* was able to detect 72% of files in a time between 1us and 100us, while the majority of the files *linguist* processed are shifted to greater time intervals.
 

@@ -1,5 +1,3 @@
-# Announcing enry, a faster implementation of github/linguist in Go for programming language detection
-
 ## enry (⊙.☉)?
 
 If you don't know yet what enry is, despite the name being so descriptive, it's probably because you aren't the kind of person keen on films. Don't worry about it and keep reading.
